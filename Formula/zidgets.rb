@@ -4,7 +4,7 @@ class Zidgets < Formula
   url "https://github.com/Ideademic/Zidgets/archive/refs/tags/v0.1.0.tar.gz"
   # Replace with the real sha256 after cutting the v0.1.0 release:
   #   curl -L https://github.com/Ideademic/Zidgets/archive/refs/tags/v0.1.0.tar.gz | shasum -a 256
-  sha256 "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+  sha256 "e8045af29033487c4777d0f22b38c87017d12552dd6107ca78c53f5145ee71af"
   license "Apache-2.0"
   head "https://github.com/Ideademic/Zidgets.git", branch: "main"
 
